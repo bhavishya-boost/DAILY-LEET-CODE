@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1108-defanging-an-ip-address) |
+| [1544-make-the-string-great](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1544-make-the-string-great) |
 | [1796-second-largest-digit-in-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1859-sorting-the-sentence](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1021-remove-outermost-parentheses) |
+| [1544-make-the-string-great](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1544-make-the-string-great) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2390-removing-stars-from-a-string) |
 ## Tree
 |  |
