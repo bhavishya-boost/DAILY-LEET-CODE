@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0994-rotting-oranges) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2073-time-needed-to-buy-tickets](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2073-time-needed-to-buy-tickets) |
 | [3477-fruits-into-baskets-ii](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0844-backspace-string-compare) |
+| [2073-time-needed-to-buy-tickets](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2073-time-needed-to-buy-tickets) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/3477-fruits-into-baskets-ii) |
 ## Ordered Set
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0933-number-of-recent-calls) |
+| [2073-time-needed-to-buy-tickets](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
 | ------- |
