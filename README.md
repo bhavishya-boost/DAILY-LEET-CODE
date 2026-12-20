@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0877-stone-game) |
 | [2235-add-two-integers](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2413-smallest-even-multiple) |
 ## String
 |  |
 | ------- |
@@ -289,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0994-rotting-oranges) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
