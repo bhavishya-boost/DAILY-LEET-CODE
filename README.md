@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0877-stone-game) |
 | [2235-add-two-integers](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
 | ------- |
