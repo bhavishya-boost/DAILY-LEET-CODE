@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1773-count-items-matching-a-rule](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1773-count-items-matching-a-rule) |
 | [1816-truncate-sentence](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1816-truncate-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0567-permutation-in-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Sorting
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Math
 |  |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1108-defanging-an-ip-address) |
 | [1544-make-the-string-great](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1544-make-the-string-great) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1773-count-items-matching-a-rule](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1773-count-items-matching-a-rule) |
 | [1796-second-largest-digit-in-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1816-truncate-sentence) |
@@ -203,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0338-counting-bits) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Geometry
 |  |
 | ------- |
