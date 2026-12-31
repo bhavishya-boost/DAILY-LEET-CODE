@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1816-truncate-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2073-time-needed-to-buy-tickets](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2073-time-needed-to-buy-tickets) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3477-fruits-into-baskets-ii](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/3477-fruits-into-baskets-ii) |
 ## Binary Search
 |  |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2390-removing-stars-from-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2390-removing-stars-from-a-string) |
 ## Two Pointers
 |  |
@@ -317,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0191-number-of-1-bits) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
