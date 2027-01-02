@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1512-number-of-good-pairs](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1512-number-of-good-pairs) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1773-count-items-matching-a-rule](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1773-count-items-matching-a-rule) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0567-permutation-in-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1512-number-of-good-pairs](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1512-number-of-good-pairs](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Math
@@ -112,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/0877-stone-game) |
+| [1512-number-of-good-pairs](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/bhavishya-boost/DAILY-LEET-CODE/tree/master/2469-convert-the-temperature) |
